@@ -5,9 +5,15 @@
 # Declaração Estudantil e Vínculo Acadêmico - Engenharia Química
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Curso-Engenharia%20Qu%C3%ADmica-ea580c?style=flat-square" alt="Engenharia Química">
-  <img src="https://img.shields.io/badge/Institui%C3%A7%C3%A3o-Unifatecie-1e293b?style=flat-square" alt="Unifatecie">
-  <img src="https://img.shields.io/badge/V%C3%ADnculo-Acad%C3%AAmico%20Ativo-0284c7?style=flat-square" alt="Vínculo Acadêmico">
+  <img src="https://img.shields.io/badge/Curso-Engenharia%20Qu%C3%ADmica-EA580C?style=for-the-badge" alt="Engenharia Química">
+  <img src="https://img.shields.io/badge/Institui%C3%A7%C3%A3o-Unifatecie-1E293B?style=for-the-badge" alt="Unifatecie">
+  <img src="https://img.shields.io/badge/V%C3%ADnculo-Acad%C3%AAmico%20Ativo-0284C7?style=for-the-badge" alt="Vínculo Acadêmico">
+</p>
+
+<p align="center">
+  <a href="Comprovante%20de%20Matricula%20Engenharia%20Quimica%20Rafael%20Ornelas%20Tozato%20Unifatecie%202026.pdf">
+    <img src="https://img.shields.io/badge/Comprovante%20de%20Matr%C3%ADcula-Visualizar%20PDF-E5D3B3?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1F2937" alt="Comprovante de Matrícula — Visualizar PDF">
+  </a>
 </p>
 
 Repositório técnico dedicado ao armazenamento, rastreabilidade e validação oficial do comprovante de vínculo acadêmico, carteirinha de estudante e formação superior.
@@ -62,3 +68,4 @@ Engenharia Química | Garantia da Qualidade | Governança 4.0
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
+  
